@@ -6,5 +6,5 @@ One important decision was using a Boolean variable called `has_data` instead of
 
 **A specific check:** The program compiled with C++17 using `-Wall -Wextra`. The test input `-8, -3, -12, -99` produced a smallest value of -12 and a largest value of -3. Entering only -99 printed the no-data message. The other required tests also matched their expected results. These checks showed that the sentinel, negative values, zero, and empty-series cases were handled correctly.
 
-**Learning:** This example helped me understand how a sentinel-controlled loop and comparisons can keep track of the smallest and largest values. I still need to practice tracing Boolean conditions and loop execution without looking at the example.
+**Learning:** This example helped me understand how a sentinel-controlled loop and comparisons can keep track of the smallest and largest values. I still need to practice tracing Boolean conditions and loop execution without looking at the example. I need to watch more of your videos I feel like I learn more that way.
 
